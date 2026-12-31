@@ -147,7 +147,7 @@ UB ─⑤ Write_Host_Memory─▶ CPU host
 
 ---
 
-## 5. TPU v1 关键数字（背）
+## 5. TPU v1 关键参数
 
 ```text
 MXU 256×256 INT8，每拍 65536 次乘加 → 峰值 92 TOPS（700 MHz）
@@ -157,7 +157,7 @@ UB 24 MB；Accumulators 4 MB；Weight FIFO 4 MB + 双缓冲；DRAM 8 GB DDR3
 
 ---
 
-## 6. TPU v1 做对了什么 / 没做什么（面试题）
+## 6. TPU v1 的设计取舍
 
 ### 做对了（超越时代的设计）
 
